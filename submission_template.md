@@ -2,7 +2,7 @@
 
 ## Candidate
 - Name: Sura Itana
-- Approximate time spent: 10m
+- Approximate time spent: 40m
 
 ---
 
